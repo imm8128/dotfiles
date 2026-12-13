@@ -14,6 +14,7 @@ LAUNCHERS=(
     org.keepassxc.KeePassXC.desktop
     org.kde.kcalc.desktop
     libreoffice-calc.desktop
+    md-viewer.desktop
     org.kde.okular.desktop
 )
 
